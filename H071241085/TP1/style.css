@@ -1,0 +1,226 @@
+/* style.css */
+
+/* Pengaturan Font dan Latar Belakang Dasar */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container Utama */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header dan Navigasi */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    background-color: rgba(18, 18, 18, 0.8);
+    z-index: 99;
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #ffdb70;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #f0f0f0;
+    font-weight: 500;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: #ffdb70;
+    border-bottom: 2px solid #ffdb70;
+}
+
+/* Konten Utama */
+main {
+    padding-top: 100px; /* Memberi ruang untuk header fixed */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+    border-top: 1px solid #383838;
+}
+
+/* Bagian Hero (Homepage) */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    gap: 50px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text .greeting {
+    color: #ffdb70;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.hero-text .tagline {
+    font-size: 1.5rem;
+    color: #a0a0a0;
+}
+
+.hero-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #ffdb70;
+    box-shadow: 0 0 30px -5px rgba(255, 219, 112, 0.44);
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #1e1e1f;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 15px;
+    border: 1px solid #383838;
+    text-align: left;
+}
+
+table th {
+    background-color: rgba(255, 219, 112, 0.1);
+    color: #ffdb70;
+}
+
+/* Formulir Kontak */
+.contact-form {
+    background-color: #1e1e1f;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #383838;
+}
+
+.radio-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.radio-wrapper input[type="radio"] {
+    width: 20px;
+}
+
+.radio-wrapper label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+    width: 20px;
+}
+
+.checkbox-wrapper label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 500;
+    color: #ffdb70;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #383838;
+    border-radius: 8px;
+    background-color: #121212;
+    color: #f0f0f0;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    background-color: #ffdb70;
+    color: #121212;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #f8c94e;
+}
+
+/* Animasi sederhana */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.8s ease-in-out;
+}

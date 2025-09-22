@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Ivan Ramadhan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Ivan</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="contact-page fade-in">
+            <h2>Hubungi Saya</h2>
+            <table>
+                <tr><th>Email</th><td>ivan_ramadhan@icloud.com</td></tr>
+                <tr><th>Telepon</th><td>0822-3268-9995</td></tr>
+                <tr><th>LinkedIn</th><td>linkedin.com/ivan ramadhan</td></tr>
+                <tr><th>Instagram</th><td>_ipannnnnnnn</td></tr>
+                <tr><th>GitHub</th><td>MegIv</td></tr>
+            </table>
+
+            <form class="contact-form">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="telepon">Nomor Telepon</label>
+                <input type="tel" id="telepon" name="telepon" required>
+                
+                <label>Tipe Pesan</label>
+                <div> 
+                <div class="radio-wrapper">
+                     <input type="radio" id="pertanyaan" name="tipe" value="Pertanyaan" required>
+                     <label for="pertanyaan">Pertanyaan</label>
+                </div>
+                <div class="radio-wrapper">
+                     <input type="radio" id="kritik" name="tipe" value="Kritik">
+                     <label for="kritik">Kritik</label>
+                </div>
+                <div class="radio-wrapper">
+                     <input type="radio" id="saran" name="tipe" value="Saran">
+                     <label for="saran">Saran</label>
+                </div>
+                 <div class="radio-wrapper">
+                     <input type="radio" id="kerjasama" name="tipe" value="Kerjasama">
+                     <label for="kerjasama">Kerjasama</label>
+                </div>
+                </div>
+
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" rows="5" required></textarea>
+                
+                <div class="checkbox-wrapper">
+                    <input type="checkbox" id="setuju" name="setuju" required>
+                    <label for="setuju">Saya setuju data saya diproses.</label>
+                </div>
+
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ivan Ramadhan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
